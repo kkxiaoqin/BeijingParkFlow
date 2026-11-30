@@ -1,0 +1,31 @@
+{
+  "work_dir": "../../beijing-park-od-work",
+  "inputs": {
+    "normalized_records": null,
+    "unit_geometry": null,
+    "park_geometry": null,
+    "beijing_boundary": null,
+    "ring_roads": null,
+    "unit_density_csv": null,
+    "population_density_raster": null,
+    "raw_od": null,
+    "grid_coordinates": null,
+    "raw_unit_boundary": null,
+    "poi_points": null,
+    "housing_2025": null,
+    "housing_2019": null,
+    "population_rasters": null,
+    "landcover_raster": null,
+    "osm_walk_graph": null,
+    "osm_drive_graph": null,
+    "weather_cache": null,
+    "official_workbook": null
+  },
+  "processing": {
+    "threads": 4,
+    "memory_limit": "4GB",
+    "minimum_park_radius_m": 50,
+    "od_chunk_size": 5000000,
+    "fetch_weather": false
+  }
+}
