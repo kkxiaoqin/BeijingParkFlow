@@ -1,6 +1,6 @@
 # Beijing park visitation
 
-Processing and reproduction code for the 400-day Beijing residential unit-to-park visitation dataset, covering 28 April 2025 through 1 June 2026.
+Processing and reproduction code for the 400-day Beijing community-to-park visitation dataset, covering 28 April 2025 through 1 June 2026.
 
 ## Run
 
