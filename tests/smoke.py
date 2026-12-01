@@ -72,7 +72,7 @@ def fixture(folder):
                           park_centroid_lon=lon, park_centroid_lat=lat, park_poi_count_inside=5+j,
                           park_poi_count_within_500m=12+3*j, park_bus_related_poi_count_within_500m=3+j,
                           park_metro_rail_related_poi_count_within_500m=j//2,
-                          park_housing_price_mean_within_1250m_yuan_m2=900+j*65))
+                          park_housing_price_within_1500m_yuan_m2=900+j*65))
         park_boxes.append(box(lon-0.003, lat-0.003, lon+0.003, lat+0.003))
     emit("parks.csv", parks)
     gpd.GeoDataFrame({"序号": park_ids}, geometry=park_boxes, crs=4326).to_file(folder / "parks.gpkg", driver="GPKG")

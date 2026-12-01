@@ -1,0 +1,7 @@
+table_id,released_field,grain,reader_facing_label,type_or_unit,definition
+Table 3,"date; unit_id; park_id",daily visitation,"Date, origin and destination keys",date/string/int,"Composite primary key"
+Table 3,daily_visit_flow,daily visitation,Daily visitation flow,"double; allocated-flow unit","Flow after destination and origin spatial allocation"
+Table 3,centroid_to_centroid_distance_km,OD pair,Centroid-to-centroid distance,"double; km","Residential-unit centroid to park centroid"
+Table 3,origin_centroid_to_park_polygon_distance_km,OD pair,Origin-centroid-to-park-polygon distance,"double; km","Zero when the residential-unit centroid is inside the park polygon; otherwise the minimum point-to-polygon distance"
+Table 3,osm_route_distance_km,OD pair,OSM route distance,"double; km","Selected network shortest-path length"
+Table 3,osm_routing_network,OD pair,OSM routing network,category,"walk or drive"
